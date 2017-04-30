@@ -30,3 +30,7 @@
 <br>
 <br>
 
+### electron 패키징 부분에서 미완성<br>
+terminal에 npm install -- save electron를 입력하고 package.json가서 "main" : app.js
+
+
