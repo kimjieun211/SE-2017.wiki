@@ -35,7 +35,7 @@
 terminal에 npm install -- save electron를 입력하고 package.json가서 "main" : app.js 수정하고 app.js에 교수님이 강의시간에 보여주신 코드를 짰지만 왠지 모르는 오류가 생김
 ![](http://postfiles3.naver.net/MjAxNzA0MzBfNTUg/MDAxNDkzNTYxODkzNTUy.LEYsREDOaAiN_V8ddIHpZXSf1nealtQNsTqQIeJpffIg.MT5uX-ZT8v7HtAYh8Sk_XCRwYmU5x92EdpsKBUUDrrIg.JPEG.kimjieun211/%EC%98%A4%EB%A5%98.JPG?type=w2)
 
-###사용한 bower component<br>
+### 사용한 bower component<br>
 1. memory<br>
 : input-search/paper-material/iron-flex/iron-ajax/paper-button<br>
 2. note
